@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Nexus 2027 | Build the Future</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h2>AI NEXUS 2027</h2>
+        <a href="#about" class="nav-link">About Workshop</a>
+    </header>
+
+    <!-- Main Section -->
+    <section class="hero">
+        <p class="tag">ONE DAY AI WORKSHOP</p>
+
+        <h1>AI Nexus 2027</h1>
+        <h2>Build the Future with Artificial Intelligence</h2>
+
+        <p class="intro">
+            Explore the world of Artificial Intelligence,
+            learn about Machine Learning, Generative AI
+            and build your first AI-powered project.
+        </p>
+
+        <div class="details">
+            <p>📅 Date: 15 February 2027</p>
+            <p>📍 Venue: Main Auditorium, ABC College, Ghaziabad</p>
+            <p>⏰ Time: 9:00 AM - 5:00 PM</p>
+        </div>
+
+        <button id="open-dialog">Register Now</button>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2>About the Workshop</h2>
+        <p>
+            AI Nexus 2027 is a one-day workshop designed
+            for students who want to explore the exciting
+            field of Artificial Intelligence. Participants
+            will learn AI fundamentals, discover real-world
+            applications and understand how AI projects
+            are developed.
+        </p>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="section">
+        <h2>Workshop Schedule</h2>
+
+        <div class="schedule">
+            <p><strong>09:00 AM</strong> - Registration and Welcome</p>
+            <p><strong>10:00 AM</strong> - Introduction to Artificial Intelligence</p>
+            <p><strong>11:00 AM</strong> - Machine Learning Fundamentals</p>
+            <p><strong>12:00 PM</strong> - Generative AI and ChatGPT</p>
+            <p><strong>01:00 PM</strong> - Lunch Break</p>
+            <p><strong>02:00 PM</strong> - Hands-on AI Project Session</p>
+            <p><strong>03:30 PM</strong> - AI in the Real World</p>
+            <p><strong>04:30 PM</strong> - Q&A and Certificate Distribution</p>
+        </div>
+    </section>
+
+    <!-- Speakers Section -->
+    <section class="section">
+        <h2>Meet Our Speakers</h2>
+
+        <div class="speakers">
+
+            <div class="speaker-card">
+                <h3>Dr. Aarav Mehta</h3>
+                <p>AI Research Scientist</p>
+                <p>Expert in Machine Learning and Deep Learning.</p>
+            </div>
+
+            <div class="speaker-card">
+                <h3>Ms. Riya Kapoor</h3>
+                <p>Generative AI Developer</p>
+                <p>Specialist in Large Language Models and AI tools.</p>
+            </div>
+
+            <div class="speaker-card">
+                <h3>Mr. Kabir Sharma</h3>
+                <p>Robotics Engineer</p>
+                <p>Works on intelligent automation and robotics.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Registration Popup -->
+    <dialog id="register-dialog">
+
+        <div class="dialog-header">
+            <h2>Workshop Registration</h2>
+            <button type="button" id="close-dialog" class="close-btn">
+                &times;
+            </button>
+        </div>
+
+        <form id="register-form">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="college">College Name</label>
+            <input type="text" id="college" name="college" required>
+
+            <button type="submit">Submit Registration</button>
+
+            <p id="status"></p>
+
+        </form>
+
+    </dialog>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2027 AI Nexus Workshop | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
